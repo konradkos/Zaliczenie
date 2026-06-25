@@ -1,0 +1,57 @@
+@use 'variables' as vars;
+
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+
+html {
+  font-size: 87.5%;
+}
+
+
+body {
+  font-family: vars.$main-font;
+  color: vars.$color-dark;
+  background-color: #1a1a23;
+  box-sizing: border-box;
+}
+
+* {
+  box-sizing: inherit;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin: 0;
+  font-family: vars.$header-font;
+}
+
+h1 {
+  font-size: 1.75rem;
+  font-weight: bold;
+}
+
+p {
+  font-size: 1rem;
+  line-height: 1.5;
+  margin: 5px 0;
+}
+
+ul {
+  margin: 0;
+}
+
+img {
+  width: 100%;
+}
+
+.container {
+  width: 100%;
+  max-width: calc(vars.$breakpoint-desktop - 15px);
+  margin: 0 auto;
+}
+
+main ul {
+  list-style: none;
+  padding-left: 10px;
+}
+
+

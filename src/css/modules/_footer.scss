@@ -1,0 +1,14 @@
+
+@use 'variables' as vars;
+
+.footer {
+  background-color: vars.$color-dark;
+  color: vars.$color-white;
+  width: 100%;
+  border-top: 1px solid vars.$color-dark-higlight;
+
+  &__container {
+    padding: 15px;
+  }
+}
+
